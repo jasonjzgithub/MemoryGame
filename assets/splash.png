@@ -1,0 +1,4 @@
+// Placeholder file - splash screen
+// For production, create a proper splash screen image
+
+export default {};

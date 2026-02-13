@@ -1,0 +1,7 @@
+// Placeholder file - replace with actual 1024x1024 PNG icon
+// This is just a marker file. For production, you should:
+// 1. Design a proper app icon (1024x1024 PNG)
+// 2. Use https://www.appicon.co/ or similar to generate all sizes
+// 3. Replace this placeholder with the actual icon
+
+export default {};
